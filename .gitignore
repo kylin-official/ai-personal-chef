@@ -1,0 +1,31 @@
+# 环境变量与密钥
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Node
+node_modules/
+frontend/dist/
+npm-debug.log*
+
+# 本地数据库
+db/*.db
+db/*.db-shm
+db/*.db-wal
+
+# 临时导出
+_doc_dump.txt
+
+# IDE 与工具产物
+.idea/
+.vscode/
+.qoder-credits/
+.DS_Store
